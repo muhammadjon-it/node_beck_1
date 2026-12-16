@@ -1,7 +1,7 @@
-import app from './app.js';
+import app from "./app.js";
 
-const PORT = process.env.PORT ?? 3000;
-app.listen(PORT, (error) => {
-  if (error) throw error; // e.g. EADDRINUSE
-  console.log(`API on http://localhost:${PORT}`);
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
