@@ -15,4 +15,5 @@ export async function connectDB() {
     await pool.query("SELECT 1");
 
     console.log("PostgreSQL connected successfully");
+    
 }
