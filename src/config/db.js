@@ -14,6 +14,6 @@ export const pool = new Pool({
 export async function connectDB() {
     await pool.query("SELECT 1");
 
-    console.log("PostgreSQL connected successfully");
-    
+    console.log("PostgreSQL connected successfully")
+
 }
